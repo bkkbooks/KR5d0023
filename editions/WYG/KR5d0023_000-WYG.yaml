@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR5d0023/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書子部十四
+  hash: sha256:59b6c5006a29a1c169640e5600631b30d9a17b0b2b0283c6e596da3e89cb6da6
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5d0023_WYG_000-1a, image: WYG1058/WYG1058-0749a.png}
+body:
+  text: 周易參同契分章注道家𩔖提要臣等謹按周易參同契分章注三卷元陳致虚撰致虚字觀吾自號上陽子年四十始從趙友欽學道講神仙煉養之術其説以金丹之道當以陰符道徳為祖金碧參同次之又稱丹書多不可信得真訣者要必以參同契悟真篇為主所作醒眼詩有云端有長生不死方常人縁淺豈承當鉛銀砂汞分斤兩徳厚恩深魏伯陽葢于伯陽之書尢所研討也此乃所作參同契注凡分為三十五章與彭曉注本分九十章者不同又謂曉以鼎器歌一篇移置于後為非仍依原本置之法象成功章之後其所䟽解亦皆明白顯暢近李光地注參同契謂諸本之中惟漢魏叢書所載朱長春本為最得古意今以朱本相勘惟首篇乾坤者易之門户云云不立章名故自乾坤設位以下祗分為三十四章視此較少一章其餘章次悉與此本相同葢朱本即鈔此本而去其注光地未考其淵源也乾隆四十四年三月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:248d0c48179be9e685a98d0fef3ee24c829b8b157abad6c9a059108d5ac74d9e
+metadata:
+  title: 周易參同契分章注
+  edition:
+    short: WYG
+    label: 【四部全書・文淵閣】
+  date: '2015-08-24 23:43:46.627511'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR5d0023/KR5d0023_000.txt
+hash: sha256:cbe838721ace6258cf3ffe399323a9d4866b479e747aff191d06ecaf0ff0b8c8
